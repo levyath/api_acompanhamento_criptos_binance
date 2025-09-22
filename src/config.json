@@ -1,0 +1,7 @@
+{
+  "moeda": "btcusdt",
+  "buy_threshold": 50000,
+  "sell_threshold": 70000,
+  "variation_percent": 5,
+  "variation_minutes": 15
+}
